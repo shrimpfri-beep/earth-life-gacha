@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:29:40+00:00",
+ "updatedAt": "2026-12-20T13:28:35+00:00",
  "sources": [
   "Google 뉴스 한국어 검색 RSS (국가별 최근 7일)",
   "연합뉴스 국제 RSS"
@@ -7,10 +7,16 @@
  "countries": {
   "NGA": [
    {
+    "title": "나이지리아 출신 신랑이 신부를 맞이하기 위해 탄화성에 선물 쟁반 7개를 가져왔고, 약 600명의 하객들이 축복을 전했다.",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTRZMUllT0cxUlJZUUNjYXBxc19vQmVZTDY2UkIwcjNCWE1rckFwSDgzN0NBUVk1cHZFc2VTMi05M3NkUEJaUThnNVNUYzNicU5wUEEyQ1BIcmd5ZExHdUV6MGNpOUREdVhncmNEb2pNS3pNMVpWQ3JUTlpyUjRDSVIwb1BjSzNjYl90Z1VBLVdhZUVaQ1VYMlE1TndfaURETng4?oc=5",
+    "domain": "Vietnam.vn",
+    "time": 1797756920000
+   },
+   {
     "title": "이브라힘 트라오레… 크리에이터들이 부르키나파소로 몰려드는 이유",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hdDlGV29ERzZDcC1UNGIwWGpLODM0NzJHQVZOeXV6ampBYlVmaS1ybEJkWnZPcjBRaUFVS1lTbDNZVVBVUEJmWDNZWlBxQjNTeUhUUHRQWXdjNlJVanfSAWNBVV95cUxQRGF5dV9aN2xucFNfVlVSdDdvcXc5ejByYnZQRW9NbDRzbGlaczhJY3E0eDJrY0F6VFVpU2tweDcxQ2pJNEVwQ0NIcnhDdjZpSTlKZ2JHd2hka0hPVEVYeTlBVm8?oc=5",
     "domain": "BBC",
-    "time": 1797734471000
+    "time": 1797734802000
    },
    {
     "title": "꽝찌성에 인공 잔디 축구장이 개장하여 학생들의 운동 공간이 확장되었습니다.",
@@ -47,26 +53,26 @@
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxd01lOEtkaTlwOXRpQzdiQXJGTXpGT2tndWE3aUZ1OElVdXkySzVabl9zbW9ENlJBN2RFdFhObm5YSjZhbkhnMmNaRkVtckw0WXd2QUlMSzZRZVFtamxidklaYkNmZE120gFrQVVfeXFMTlZxbUNIV0V4Y0VsM0lmUm9obUlxblF3ZnVPSTg5R0JhVjgxMlZDOWZoenNNbFpVNW5jRFdLdXNXRDd4WEhqcEQyUTM0S0NVX0dRMW1abmNCNWZOeGZZYk9BdWNPemVWOG91UGc?oc=5",
     "domain": "현대경제신문",
     "time": 1797582472000
-   },
-   {
-    "title": "나이지리아 기독교인 공격 우려 커져… 교계, 성탄절 앞두고 대응 촉구 : 국제",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KWU40dDI2VW5IZmtMeHhOdXFWLUZYeDlnSTVqOG1ZUUItd2wyRXhieEUtSk5McHBFQzB5Z1Zxa2pHLXNHOUNVU1JEYlNwX1N3TktLUlo5WQ?oc=5",
-    "domain": "크리스천투데이",
-    "time": 1797575466000
    }
   ],
   "ETH": [
+   {
+    "title": "BBQ, 에티오피아 등 동아프리카 4개국 진출…내년 1월 첫 매장 : 네이버 블로그",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUVNWC1iSHhXamdBdmxobDBKd1p0c2dJUTJpcHY1cVZEa01aX3lrbm9oRVhVQm5rNy1RMkJ6UVhlYmRLMElRZ0w0SUJZTWpELTJvUGw0SFVFdHlUREMtWWZGLXVTN0wycXZralNkZ0I1aElDdGEwS0VidXdzME4weUN6STVldlplTkdlYi1n?oc=5",
+    "domain": "Naver Blog",
+    "time": 1797751671000
+   },
+   {
+    "title": "광저우 마라톤, 5도 새벽 역대 가장 추운 날씨에 3만 명 출발…“기록엔 유리” 반응도",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40WkNidmRGeFhLYk1jRGRfTG13SllidkRHbTVjUVkxMWJiTTRrM1ozX0NfUF9MdXVNWHlVemNDOTZEY3FiR3ZJSFJIYm8zeEV4dDlNSmpn?oc=5",
+    "domain": "위키트리",
+    "time": 1797748500000
+   },
    {
     "title": "윤홍근 회장이 이끄는 BBQ, 대통령 표창…K치킨 해외 진출 공로",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFQU43UDZsM3otZ1dvWF9aVVVmVTRMRy1SdDkxNUlhQVNUa2RtaGh3UzdzaUVKT3pCaDRYY04zS1VOeTI1M2RPZHFkX0VTQzBxQTZONW9lVE9VQQ?oc=5",
     "domain": "한국경제",
     "time": 1797731701000
-   },
-   {
-    "title": "BBQ, 에티오피아 등 동아프리카 4개국 진출…내년 1월 첫 매장 : 네이버 블로그",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUVNWC1iSHhXamdBdmxobDBKd1p0c2dJUTJpcHY1cVZEa01aX3lrbm9oRVhVQm5rNy1RMkJ6UVhlYmRLMElRZ0w0SUJZTWpELTJvUGw0SFVFdHlUREMtWWZGLXVTN0wycXZralNkZ0I1aElDdGEwS0VidXdzME4weUN6STVldlplTkdlYi1n?oc=5",
-    "domain": "Naver Blog",
-    "time": 1797729891000
    },
    {
     "title": "드링크히어, 버섯 발효 커피 ‘몰빈 오리지널’ 출시",
@@ -97,12 +103,6 @@
     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1jeFF0UVNJVHNiZ1J2NlU2b1pQeVpmNGkyZnFHWnRGQVJrSG9ZaWFjN0R4aU16VE1IQWlXR0ExRXpsWW8?oc=5",
     "domain": "한국공공정책신문",
     "time": 1797644921000
-   },
-   {
-    "title": "빌 게이츠·샘 올트먼 여권정보도 노출…세계 6개국 출입국 시스템 뚫렸다 > 시애틀 뉴스/핫이슈",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13MThOMlFBTTl5eUFyd0ViaHhWVWJ6YVJHMDNEWDRfNnVhQUlwaUttVkppcEdVWDRxLWs3ekU0ZGFPNVpVMUp3UnlzSkR6ZDhuUWJrbDlXbHpJakNYLWxrZ2tIcmMwWGREVC1EWDRybWM?oc=5",
-    "domain": "SeattleN",
-    "time": 1797644317000
    }
   ],
   "COD": [
@@ -123,6 +123,12 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LZ3MzbFc5akNoN2xUbmFFZFJralhKcC1ZN2JuNk1NWjQ5QnlDTmdTYXp1RFVXY05ub1diNDJ5MC1VLU9RUFBHdmEtQkNuRHVINGFTLThzNnhSYmVpWEdiNE5oempTaVk?oc=5",
     "domain": "제민일보",
     "time": 1797674544000
+   },
+   {
+    "title": "Nigeria vs Zambia 1–0 | Esports Nations Cup 2026 MEA Qualifier Round 2",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcldEYjdPOWs0NndlUjVTcmZmZTNnSW1jNXhvUzhrekFya0dwMUYtWmtwT1JzMWdwQ2RtMjYxcGVNSnZhem9RUnRRc0kxT1lzcmlveEpqVWZtX1NsSmN4dWJ3LVlWenQ2TkRpNEdKNlZkVDgwQTkxU2hwekNCeEdSbElHTzdUZFJPajdiR0JfMTllUzVrZjNleE5hR3F3aGVrRWZ0eDE5eFFRMGV4OWpQZTR2SXEtNllFQ3N5QlBRZVF5bjJDdVhUVU1EZ3htSlJTX004dlN0djRqYUpWOF9aeGJsMHptdkE?oc=5",
+    "domain": "Sheep Esports",
+    "time": 1797669514000
    },
    {
     "title": "Bas Uele 산불 지도",
@@ -147,15 +153,15 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzJub3JKV2hFbWJwZXJ0WVo4SF82ZzlqUTNuTHdEMzR5RGJ2cEJYLTZjajBFckR4d09wcGY2RGpIQlNsMjRVZ2RDbXZCdjJKODVmaHRyWFF5Yi00UEZLYXFhWjV2NVM1ZVR0Ykp6RWZlVWF5RzVDenZ2eE5TVV9KS3pHOThyWmk2MHJ4ZTRhaFFFal91cTlpQXA2MHhrNnRTbERNMHNVempRMHRr?oc=5",
     "domain": "Vietnam.vn",
     "time": 1797649455000
-   },
-   {
-    "title": "난민협약 가입 34년 만에…난민 배경 이민자 17명, 정책 자문 시작",
-    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1jeFF0UVNJVHNiZ1J2NlU2b1pQeVpmNGkyZnFHWnRGQVJrSG9ZaWFjN0R4aU16VE1IQWlXR0ExRXpsWW8?oc=5",
-    "domain": "한국공공정책신문",
-    "time": 1797644921000
    }
   ],
   "IND": [
+   {
+    "title": "EU, 인도 산업 탈탄소화에 5억 유로 지원…FTA 결합한 '기후통상' 본격화",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ONzI2LVhtbUJmeWJ5Sm9ialBZUjloVHJXTlphWXVOZUxSOFVWSWVVU0QxdjVWNTJRX0hhQmM0aWNYSnVGckdnZEhXWkx1b3FJM2tOSmhzZDd0eVhLNVV2Qjl5SkRldVBYWHdNLQ?oc=5",
+    "domain": "ESG경제",
+    "time": 1797756751000
+   },
    {
     "title": "인도는 무역에 문호를 개방하고 있으며, 수출액을 2조 달러까지 늘리고 루피화 가치를 '부활'시키겠다는 야심을 점진적으로 실현하고 있다.",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3dtREhBeURVLTZsZU5TaXJPV3JfNW1YY3Vod3k2UjRlZHlrVEtHRlRaN0syY3picTNUYm54RkpfNktiWG5ERmplS0F0bmtRRDU2SGtjT3BSQkZqU0FDT1dzeThiZEVWbUF0ZlVubDNNaHlQRzNXT3JEOWhvbEwzbFlhaW9NZ0FQTlVvcGR6MmlTNXl1c0dsNEFMbldrN0NsR0cydXBJVTBhLVB0R0NOc1VyUGIwRFNzNXExY2dWU21fUHQ2bm5TblVNTTluSXZiUkFEX0JLQnBsVHc?oc=5",
@@ -181,6 +187,12 @@
     "time": 1797667218000
    },
    {
+    "title": "현대위아 7톤 경량 자주포 아랍에미리트 수출 2029년 인도",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1za1oxVjFha0pCXzlmSHlvUko4dDc1d3FBRkVJYlg1clNsb0RuWG83bFVEdkMwSXl0UFI2TzliTGlBeHhmOXF3Z3Rfa2NLU2J6bWxwTlZYcUE0cnBIRWtGVjJLX2RIMlFyTE1nR2NsUEQ?oc=5",
+    "domain": "리드경제",
+    "time": 1797628560000
+   },
+   {
     "title": "인도 언론이 베트남에서 건설 중인 '세계 최대 규모 경기장'에 깊은 인상을 받았다.",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYV90WUdXLVhuX2JSbXphZmktbDRfUk5xZjN5SWtkSWIwTUlQRTgzbFVQZWdVNFBMd2N6eUdITU9pbURsUHZwd1pnU1U2dmtEdVdIWERnOFZGM0VSbU54cGU5VTJ4SnJPZGNmc1JKcnFaRm9KVWdoX0NSNkYzcHBRZjlLY2M0MDhvZzJkbmpuVm9fRWJDQS1EYVJmNWJSMkhCdUNMU3NnZXBvZHBpcDJUcm01dTM2UQ?oc=5",
     "domain": "Vietnam.vn",
@@ -191,21 +203,39 @@
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ySlRpRGh3Q0VtNFNKNC05ZUhIYVhScE5yWGdBeXlyR3plblFhTUtJR1VCV182RVlWZWl1UWR6bVg2TzE2S0NzRTVNbFVzTnJZV0dGYi1ZbUNmQlZqNTNXdEJ5UXR5RmdPamxB?oc=5",
     "domain": "마일드경제",
     "time": 1797588660000
-   },
-   {
-    "title": "현대차도 베팅한 인도 시장…150조원 기부한 ‘인도 이병철’의 꿈 [흥부전]",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MRmtJUWJQMFlJMUEyWENmSmFXOERTS0t3TVJoTVF4UFp1d3lwWXpiQk1NOG1vYWtmdjM3Slc2djVtaTFPWEdlNV9fYUJvUW5zTW9NS2tR?oc=5",
-    "domain": "매일경제",
-    "time": 1797585115000
-   },
-   {
-    "title": "14억 인도 시장 본격 공략…농심, 신라면 푸드트럭 개시",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MVXlZd2FSY3R1bEJUcnh5Ti1xbDV2eHRYUGVWZ0RiNURudTFfZFM2UFZBTmROOXJVMkFEVWVvYmN2bzNNTkFRNWpyZmRDSXk1VFRLMFNtSVJKX0dXM2p1OENUT0VURWdnU1dmZ3ZKOGtQY0F20gFyQVVfeXFMT2xVeXN3d2p3eDVpQUdCS1JITWdkdXQ2Ni1rdEVvTXRubHNyUFpKLUhrVmRaanY5TTduQy1PMWNVVkV1bkNBRnpBaTFsRTdOREY5UTc1Qzd4M1htRnlUaUJrM25IZk5lTjBrelBrN1hvT1FR?oc=5",
-    "domain": "메가경제",
-    "time": 1797582100000
    }
   ],
   "PAK": [
+   {
+    "title": "눈 내린 파키스탄",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yS3pnc0hEaC0wb2cxN1FkazQ3XzU2WlpNYk9WVlBYUzZUTmZCSEIxcGE4dU1idzNEc1FSYzlqVmphYWRRM2Q3cWVFUlBSajRJcmloSFYtRUtVaEszZnVMSlpLWE9oRTJsQVlXZTl3?oc=5",
+    "domain": "국제뉴스",
+    "time": 1797767089000
+   },
+   {
+    "title": "파키스탄 발로치스탄 유혈사태 확산…해안 고속도로서 민간인 10명 피살",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtdk41aFdMOEtqb3pfTU4xWExkMC12Qm5wUHg4VFhibDJCWE9RbFpJX3U1U2hRNElvRU1PYmktZWlQVUQtWTRUUVFVR3UzUHUzSVZnZTM3SkNQMEt6cjloRlBqZEczUzg?oc=5",
+    "domain": "제민일보",
+    "time": 1797766320000
+   },
+   {
+    "title": "아시아뉴스 국경 총격 사건으로 다시 얼어붙은 남아시아… 인도와 파키스탄, 외교관 맞초치하며 정면충돌",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdXJhbmFKSXEwSnpwdVpQY0xJblpBdG8xSFU4WG50dXJNYlJFQmFPZUF0cm5NQ0NzWVFwTzVYWDVMNWpUclZ3bnFTTnRMTDRfLWpabnNfRGV4Zw?oc=5",
+    "domain": "뉴스케이",
+    "time": 1797764444000
+   },
+   {
+    "title": "파키스탄 기독교인, 신성모독 혐의로 4년 수감 끝에 무죄 판결",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FWHpzNTV5V3A0SEJTdnQ5OExCemtHVC1ZOENmNjQxaHQtWWpGempjSG4wMmhrbU9hOGVMRmVCUmNLNGlHZTFyR1JLY1o0eGpBcDJSWlI0Y9IBXEFVX3lxTFAtQkNhV3JNUzROUE1qNVZPQmpjdUtSaUZnMklHVkNOazBBSEpNODc4Uzg0dUpsNjhrUTZYMjJUNERzTnk5NE1yT2tFMXBURjNYUkcxVVNsMmRGa1BQ?oc=5",
+    "domain": "기독일보",
+    "time": 1797756059000
+   },
+   {
+    "title": "국경 넘은 여성들의 평화 연대… IWPG, 평화리더 51명 배출",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DcUZSaFBfTnBBWF9sOE4zVEZjbXR0VkM0QlYwLUpkQ0YwaTRCRkI3TFNBdWFPUWxUY0VNd2NXODhPRWtwWHB6VXZsd0JidlhLMlB6RzBCOW9lQ2FzMnRZbld1d0JDNmI3d0E?oc=5",
+    "domain": "충청매일",
+    "time": 1797752704000
+   },
    {
     "title": "中·러에 이집트·파키스탄까지…‘실전 연합훈련’ 깃발 든 시진핑의 계산 [밀리터리노트]",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51eExaOS0yTllFLWMxT0djQ0lzVm9adjdWeDhZemhfMHFtU3BoSGk0ZDJyQTlJSEVHaU9hVDBLcXlZZGZjdHR5dXV2dHlLNFRnYWwzOGVqU1dlS1hmM2o3VkhCb3JVRlQ2aWRUX3ZwVVVCR3NoakRjTHhLMDNkS0U?oc=5",
@@ -223,36 +253,6 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YS0t1LW9veGowRk9YaUlkanhLb0szTHdPcnpiX2gteG1rZC1vYWx0MHJoVFRZSnltY2ZhSDN4bzdTMi1Fcjd6d2tLQzNLcHMtZHYya2JmVlpzNWZUelJUdzFkM2NRbERmU2kzRA?oc=5",
     "domain": "워크투데이",
     "time": 1797725403000
-   },
-   {
-    "title": "세계여성평화그룹, 미국·멕시코·파키스탄 여성 51명 여성평화교육 수료 개최",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MdkZhSms3OGFDaFo3T0VTWWFLdG5FWlFQVGxXRE04RkxzX3NJbncxcFB4UDRKX2k2SFVpdnJtUzVjeFk3aEpRQnZjSWZneDhMSUZ3dmNiZUd6OFhMV2YyQnJWMWIwaThYSGluYjJxMnpjQWM?oc=5",
-    "domain": "충남일보",
-    "time": 1797723600000
-   },
-   {
-    "title": "어디서 이런 亞쿼 데려왔나…파키스탄 국대, 수원팀 입성→재계약 전격 요청하다 \"한국전력 위해 뛰고 싶다, 팬들이 사랑해 준다\"",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUjB2OUJDbXpXVTJhdFBzRjh1OVk3ekVPTmF4WE1HbmtrZnZFV0lSZVBRTDc3MnpQV0twV1p1ZVIzZEw0X1Z1SUFVYUs1bkVnRW1hcE5iRlRBRVVyVGlTTw?oc=5",
-    "domain": "마이데일리",
-    "time": 1797716460000
-   },
-   {
-    "title": "파키스탄 펀자브주, 몰카 스마트안경 금지 두 번째 연장…휴대전화는 빼고 상인까지 겨냥",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DU2FhT0Z6ZW1kTTRfaXI2ZFRkVFRGci1xd0c1cmhjOGdsOVFsRkVHZHYxN0VPdjhWWXYyVUJqQUt5Y0hnNFgtVFJnalozdU1fNjdmMmZn?oc=5",
-    "domain": "위키트리",
-    "time": 1797712260000
-   },
-   {
-    "title": "“44kg 쑥 빠졌다”… ‘손맛 짜릿한 운동’으로 다이어트 성공한 남성",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90a0UzNVhCSUh6eEVhS3lyeElWcGlSUFhSX2M5ZjhwbTZQcGRMUTQ4dF9PSWhENEVxakJBbFJPYV91N0VyUzRmbUhMOW4xSldnYVdrYXRzMl8xUTc4RTZLcWpVNERfQ1dRc2FVdVFXRUkzelhSaS1oQ29BOTFnVU0?oc=5",
-    "domain": "헬스조선",
-    "time": 1797692460000
-   },
-   {
-    "title": "파키스탄엔 중국산 잠수함·인도엔 미국산 초계기, 인도양으로 번진 미·중 경쟁",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzSDNoang2WU5aVlZpYXRVWmcyZWl6WDVXeUR0REN3cEg4ZHdJeXQ1SWszNFNlUkNESzUyaDlWUV9fSlBCYUtTU01ZTkdjLVRGOXFIbmUwUFRrazQ?oc=5",
-    "domain": "The Economy Korea",
-    "time": 1797669854000
    }
   ],
   "BGD": [
@@ -307,6 +307,12 @@
   ],
   "IDN": [
    {
+    "title": "휴로틱스, 인도네시아 의료시장 정조준…현지서 쇼케이스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPcEJYNWlrVHprQXBaMXFfdmRfWXJBWU1pT3hCdE9IWkd0YWNPWlRFbFRzd0x4czhHN2hSeHNhelJCbzZCaFFvUkpKQW1YUWtBbDJaTWFGdHZuenpwcTY3UHYtYUgwaFhqZ1RrZA?oc=5",
+    "domain": "메디칼타임즈",
+    "time": 1797733120000
+   },
+   {
     "title": "인도네시아 우리소다라은행, JP모건 품질상 2관왕…누적 9개 기록",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENVZGalpIN1o3dmJXMlFULWNRUG1aWUg1cktnMHZMRWJGUi1qdW9SdmxLeVFDRmM0YmR1YXdrci1XVnFPcm1Cc1c1Z2p4RWxEYzJXQUwxRGRuanllWnJ5T3c0ZzZrb2x5RmhSR25GeUszYVoxdGtld2dqNlVDNGs?oc=5",
     "domain": "글로벌이코노믹",
@@ -331,6 +337,12 @@
     "time": 1797670339000
    },
    {
+    "title": "美, ‘젠슨황 내연녀 회사’ 인도네시아 법인 블랙리스트에 추가",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LcG5rMVF2RXZ6S1VXU3c3cUMwQmdKVTZfOWRmem5TWHBZVkNLUTROUEFWUnVvMFk4OHROVEh1OUQ3a0pkNEpWeEdwd2JXY2ZKTHNxdnRB?oc=5",
+    "domain": "중앙일보",
+    "time": 1797639371000
+   },
+   {
     "title": "일본 중앙알프스서 인도네시아인 27세 등산객 사망",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfREhaQWg4cDBTWG5uWEY5Q0hMTG5GVkNNMU1RRnpxdFk2M0Y3MkJaZDRoYnpMcWV0X1g3Rjl3M3pQZ1NrVFg4a1pYaWJmbGUyc3pXV1RNZ1J4ZlJyM2UzQzNqX3lPLUI2?oc=5",
     "domain": "아세안익스프레스",
@@ -341,71 +353,71 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM?oc=5",
     "domain": "연합뉴스TV",
     "time": 1797624540000
-   },
-   {
-    "title": "상무부, 메가스피드 인도네시아 법인 등 47곳 블랙리스트에…‘올해 7곳뿐’ 비판 뒤 확대",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xVjBoZzBxdlozSjh1ejR3eEpWZ3daUlN2VnBLM2o4ZEpWZVRvSkpycUtmcEYtMjlONmVXeG5IUTFtNDRIeGs0dTZONWFuME5MZUdUdkVR?oc=5",
-    "domain": "위키트리",
-    "time": 1797618660000
-   },
-   {
-    "title": "한국형 산불 대응 시스템, 인도네시아 수마트라에 자리 잡는다",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1ekpNeFlVR1ctWGdYNXp2RF9YOWw1b0hjanp2eTB0Q3JsOGd1U1dsTnVEamtZZWExR2FDX0lveVN2SUNpMjBrQ0lrOTgzZkJiWTNid1liNW9tT1U3WnF2RFFkc2NoY2xpT0tv?oc=5",
-    "domain": "농어업경제귀농신문",
-    "time": 1797593941000
    }
   ],
   "CHN": [
    {
-    "title": "중국 기술주 40% 급락, AI 거품의 신호인가?",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNYl8zN2pkMW5fUG9kWW95T21IMHZIa3lMS09zN0tabkNtWWtGa3Izb1VZTUlsMDJpQ1lSeHZoaUdaY2xWNmZWWjJiT3BwOS11aXB1c1JoOEZFRzE0cmlVNmlSRlJ6WTBGMndXd3F6WDhkblIxbS1UcmdRek0tbGZaOTRHX2Y4cG5qUHBkZDB1ejV3R1FVNWdYWnc3Q003c3hpSDdUQmNhSUZsWXY0d3gxMnZRU0dSaE82N2syUE1nRkpZTDJ6dUpsMnR2czltYl9iRDYyZFdIODdaUHY3WWJPOFJ5bmVJcUJVSHdsNllsTjRWMWljbVMzMlN5RDdHOWdUQkRjdlp2RjFZWUp4?oc=5",
-    "domain": "IDNFinancials",
-    "time": 1797742800000
+    "title": "중국 중앙정부, 하얼빈 병든 돼지고기 유통 조사·문책 지시",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04bXp4S2J3QXQ4YWxEZXVydlBmcVVvNWFsRVJ1WmlFTEZ3NjF5UDB4WFVkVTMweVFYV2laUW5TN1N4WFBsR1RUbzI4UkZmNklKVndNZk1aRTllT3JMdWtfcW5NYXhUNllRa2tIVg?oc=5",
+    "domain": "메디컬투데이",
+    "time": 1797761448000
    },
    {
-    "title": "中, 한국인 추정 외국인 '불법 선교'로 잇따라 처벌·추방",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fZEJPTVhfTTk4WFl4c1V6U2gyWWRNbk5xR1JjalY5SEpyMnAzeHk2REpRNHYyZmxkaUtRb2p5aXRSODlRcU1ieW5ocll6VE8yWllNTFk5eFdoWkJrY3JaRdIBYEFVX3lxTE9fZEJPTVhfTTk4WFl4c1V6U2gyWWRNbk5xR1JjalY5SEpyMnAzeHk2REpRNHYyZmxkaUtRb2p5aXRSODlRcU1ieW5ocll6VE8yWllNTFk5eFdoWkJrY3JaRQ?oc=5",
-    "domain": "연합뉴스",
-    "time": 1797739326000
-   },
-   {
-    "title": "장동혁 \"국정원에 기술 유출 제보한 국민 중국서 중형…정부는 손 놓아\"",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kQ0ZxYWZheVB4TUtnWTFYN3NfcFg3dzd2VjVaOXJLb2NIbmNwZTU5NGg3WUkzVW5vMW9WTFFYUlZWU3NwRzRTTVB5VHd3bGJHZ25VTC1aZmJ4a2J2dlUxQXI4eUM3VmxBT005UUNB?oc=5",
-    "domain": "OBS경인TV",
-    "time": 1797738482000
-   },
-   {
-    "title": "“누구에게 영감을 받아?”...열 받은 中 정부 ‘듄3’ 시사회 취소 통보",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE50UU5oZHZGdGNiSlE0OWdzZjlTTV9ObXpJV1J5dXZjRHpVZGI0b2VXMmRSWjluTXdSeEs0S0p5TVhTbmItZ0E?oc=5",
+    "title": "일본 군비 증강 공식화…미국 '환영' 중국 '발끈'",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2cm9KZFNLZWtHWDhBYVNzUE9sa044emJDRjhzWVpJNm1XTG5aeUV4a096OTVVX3Y2VXR0WGs3SThTQ2dJOEE?oc=5",
     "domain": "매일경제",
-    "time": 1797733696000
+    "time": 1797755437000
    },
    {
-    "title": "미국, ‘엔비디아 칩’ 중국 우회수출 차단…대만 기업 10곳 수출통제 명단 올려",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfd0tBbExyaHB3WWNFcElKWTVmdGJDSVNIbW51alNsRm1kY0oxalFKME5fSExxUnR4bW5VLTFmY3JLbnFlSV9ZcXhkR2x5cHRSMDVycUtiNDhLZVM2N1NKZnpVR0taTUp1aWNwUndn?oc=5",
-    "domain": "아시아투데이",
-    "time": 1797730153000
+    "title": "중국 증시, 올해 월가 낙관론 빗나갔지만…내년 또 상승 베팅",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YQ2RBQV9BbVZ1NHVac3lRaUlFYVJTOS1UYmlNU2hqdDQyUFNxakRNdFhQTU5RbDRDQzNnbm1EaEVaS0laVmlxTGNPLTI3SVlzY09uMjIxRzVHUdIBWEFVX3lxTE1fMGRtVTczUFFXRlFZc0Y4a181SVRaNXJaUmdWY1UxTTM4WE5sRWhwbk5JWnY1d1Y2eGRyZFlxVVg1c0lwd3lsc2JWcFZCVzZDSGh6b08wNnI?oc=5",
+    "domain": "아주경제",
+    "time": 1797752034000
    },
    {
-    "title": "하워드 러트닉 “엔비디아 AI 칩, 중국 유입 시 작동 불능될 것”",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrTGlMUDVFWUpjNk1PT1gzOUNGNE00TkRweXlhclNNSDdTbEcwU1JMY2JkR2EzVDdqalJJdzAtVVIxY0dPWnROb0FwMG9qUFZ4T3lJRXRtNy1PeHgzYm16Wm43NXVUaEdic3VsdVNSaXRyUdIBdkFVX3lxTE15SHN0bW11OWJrLXh0WkpDZFdNT2N6dWtvbHJDLXVtX2tZSVUzZ1NFLXVYVFpXdVdaV0pwd1g5c3JDcDNsaWZBT0hqdU9xSkM2c254YjFtVmFDQTZDNXJhQ2ttNS1LUDdxZ2tBUzN1VjY0bmNjeXc?oc=5",
-    "domain": "포춘코리아",
-    "time": 1797724800000
+    "title": "중국 매체, 일본 안보 3문서 개정에 “총력전 체제 부활”···강력한 반발",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jczJfQ0dZc2dSZ0Nzb2hjR2pWNkd0aGxQMFptbGZmOW9keHBBeFluS1ZaUWlqcWlGZi1pZXhMMWJNVVRIaktoS04tS0lPM1Uwd25SajV6UUd0QdIBX0FVX3lxTE9GUXhrZGdHU1ViSW5ISnRlN1MxdTFoVmpoOFJXVFVvOE5ZMnowbGR5c082SndyUlpvZEV0RTk1V2Z2NDZFMEVlTGVfUE8tWjBxVzRWV3k2TTNsRVo1ZEVF?oc=5",
+    "domain": "경향신문",
+    "time": 1797751200000
    },
    {
-    "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
-    "domain": "비즈니스포스트",
-    "time": 1797714000000
+    "title": "트럼프 “대만·중국서 반도체 생산”…대만 정부 반발",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sdm9rSGwycHhEZGp5ZFVjSUM0aDUwTTZQYVdST0VILVRCNjdDcGd6S2QxSDlmTDFlOXdDT3J2UGpwVno5UGRwdk9uSQ?oc=5",
+    "domain": "재경일보",
+    "time": 1797751020000
    },
    {
-    "title": "[AI 프리즘] 과잉 투자·수익성 악화 덫에 걸린 중국 AI…경제 논리 삼킨 미중 기술 경쟁의 위험",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrT2dEYUdwV1RPVlBLZ3VBMEdtR1QwaFRQMGJXcnloOUl6OFFuT2M2RlhpZVN2OUpzd3JyTG90MWR6QUoxOWdnVG9jVkpNMVljN0VCdkxxLW9za2dORjRYQzMyWVFxWjhvaG1xZnpJekM?oc=5",
-    "domain": "위키리크스한국",
-    "time": 1797713730000
+    "title": "'병든 돼지' 유통에 발칵 뒤집힌 중국…정부 나서 한 말",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZzlaRVBNT3dLaW9uU1VPZkZsLWRpSHVSUllGSE5VN3c5dlFXTXFQaEtBTUE2VkxBV2RKakQ4c2VMbWZzQ201cHk4ZGxXNVhRaXYzdDNyNU9CQk1rQms2TU1pc3lpRF96a2c?oc=5",
+    "domain": "SBS 뉴스",
+    "time": 1797749848000
+   },
+   {
+    "title": "중국 주도 AI협력기구 첫발⋯“실리콘 장막 없는 공급망 회복 목표”",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51d0NGYmtmTVRYTDNnTC1BeTZqTDRlelRVbFBVNjlrdWkzQnhqZFQzeU00alczTF9YNWk0cEhpQmVneEYwa2RDeTV4dWMxQlBTcUtxNg?oc=5",
+    "domain": "이투데이",
+    "time": 1797749820000
+   },
+   {
+    "title": "중국서 병든 돼지 도축해 정상 고기와 섞어 유통…중앙정부 문책 지시",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GT2hFLWlnUjloTDZORGJiSW1NZGpzcUZwcmRJMERjQVFCMEVqS0Q1SzRSQTU1bU9sV1VBSGduWjU1V1R5TnZlQWVya3ZTOTZ2VjJrd0hOaE1NNDBuOWdkQXZPcEJTQy1adnhVT2VtQQ?oc=5",
+    "domain": "전남일보|진일보",
+    "time": 1797749182000
    }
   ],
   "KOR": [
+   {
+    "title": "황덕영 대표 “정치·경제·사회 등 대한민국 모든 영역, 성탄 기쁨 가득” : 교계교단",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMEtYdHdOeWlDTXlORFQzN2F6R3pFSm5DNnlxNzZkeGZDMzVxTW8yS2YzblFIaTVlN3hkUDhVeW5vaHBoSHBDeURuNm5OX1dBLVlhTXBWcw?oc=5",
+    "domain": "크리스천투데이",
+    "time": 1797772198000
+   },
+   {
+    "title": "K글로벌리더아카데미·대한민국사회부모클럽, 홍콩·마카오 태권도 교류… '2026 화랑대기'서 특별상·화합상 수상",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vb1FSN1djMDlvRDRFaHVKX1pEZDFaay1XSkxLVDBCQXI1SzdHemhpdXV4ZmJaa3NSR2hDSk5OdlNyenF5LUNkdkxjbEdaRzd4d3ZSY1pzMjdxR3d2RE44aWNJSkR1b0dyclNJZNIBcEFVX3lxTE9KRnM3cm5ZOTd1SHFLSHl1X2l2ZmhFZWtpZWRjRl9aTGNYeVZGaXozRXRLbmt1akhzODhHeDFoVlFxM3diMXNraTVJaFMzbTRrcGZPRFh4aEphWXUwaUxCenhybE5yTEc0eDgwckc1em4?oc=5",
+    "domain": "WTN 월드태권도뉴스",
+    "time": 1797730443000
+   },
    {
     "title": "대한민국 6번째 고도 ‘함안 아라가야’ 지역사회 대환영",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRNVNDdmh1QmtQZlhMS3lBUGRLSkVfUTJmY01mTUdqSk9HV1dsaklyZ0lkbkhmUlZCWTlmZ1BzRDlzd1JmMy1xMUlBdzhRalhGSDJiOTlPbDVPVy1GT0x3RmE4UTBXQ2Y5Y0E?oc=5",
@@ -441,21 +453,21 @@
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BRFZNSDJvY203anFrWVdRS3BNQUdDMS1pVllxUTBLRXZpT0FuWjFZbnBlWXZteV9hanVMalM1NWdoc3ljXzJwX0NEdXZSUDFXSlJ6dTF0X01iVHlGbXNLNkpwNHFNcDlFTHdZ?oc=5",
     "domain": "독립신문",
     "time": 1797641276000
-   },
-   {
-    "title": "법무부, 제1기 난민참여자문단 위촉식 개최",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsb0h4S3hORHZ4VTdUdTVKV0pHZWk2M2dRa19TWW9KZmppemRpV195Q2EzX1JaNG4zbWx0NWpxQklqMXgtU2NMblZIYU9fUmpOVkROa1FtY2F6MkNJTEd6bF9YXzk1V0pZZjRDMVhEc3VFb2Zi?oc=5",
-    "domain": "글로벌뉴스통신GNA",
-    "time": 1797640203000
-   },
-   {
-    "title": "메트라이프생명 사회공헌재단 '2026 대한민국 자원봉사대상' 행안부장관 표창 수상",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXV0hES096XzQyX1M1SjF5V0hQcEtYb1BVMEhPOU80UXAzdjU5UWR0LXU4UHQxU2pvWElDaVJDZmZOZ2ZQYkFUeTQ4elQtYnF5U0l3YTA4aWZJMkhIaEtMdXpHUGs1TEJkNkxB?oc=5",
-    "domain": "마일드경제",
-    "time": 1797598680000
    }
   ],
   "EGY": [
+   {
+    "title": "이집트, 타바 항만·시나이 철도 건설 추진…무역 회랑 연결 - 뉴스 및 통계",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRHRDTlBDc2NNN2hBeU1CRUpYODBVaDduc3RYVm9vSksxME5UWlI0STBUby1Qa1hyd3ZFbS0xREFKc0FXNW5XSnVkek1YX1k0UVNYU3I4ZVZGTlhva3JIMzJ1a3htQ1dWQ29WUlZmVmc5aWdHQ3hESmlUZDQyVlF1eHlzLS1JdEN3djJsNklTa01JUQ?oc=5",
+    "domain": "IndexBox",
+    "time": 1797769362000
+   },
+   {
+    "title": "포천시가족센터, 정상회담 통역사 초청 청소년 세계시민교육 운영",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iUFROWkJ5UlF4U3B5Uzk1ZHlNZ0hKc1NMVzFPOVoxODRPSWtWTHp6UWJidllCOV9yajZKRlpsX2Z1Um1xQWE4azg2OHJuV2tCQlJRYVhvZ2xWZGdQS2Nnd0N3?oc=5",
+    "domain": "경기신문",
+    "time": 1797753849000
+   },
    {
     "title": "中·러에 이집트·파키스탄까지…‘실전 연합훈련’ 깃발 든 시진핑의 계산 [밀리터리노트]",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51eExaOS0yTllFLWMxT0djQ0lzVm9adjdWeDhZemhfMHFtU3BoSGk0ZDJyQTlJSEVHaU9hVDBLcXlZZGZjdHR5dXV2dHlLNFRnYWwzOGVqU1dlS1hmM2o3VkhCb3JVRlQ2aWRUX3ZwVVVCR3NoakRjTHhLMDNkS0U?oc=5",
@@ -491,21 +503,27 @@
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0yT01ZTFFybmN5U0ljbkowRjNib1poVEZ0Z2lOSW5xNUJhamNlUVZpUkh3TTRzNjI3S3N0dWx1Y0N3UmJWdnBJ?oc=5",
     "domain": "판다랭크",
     "time": 1797635182000
-   },
-   {
-    "title": "튀르키예·사우디·이집트·파키스탄 'R4', 베를린서 한목소리… \"중동 문제는 중동이 주도해야\"",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aOUFfbVFoa2NoYmZqMHd2NVVWT3Yya3RzOVl1Q3BVenFKRHZwc2VyYkhyclhMNkE0QjFRVkp2YnZOV3A3V1M5NjR3?oc=5",
-    "domain": "얼리어답터뉴스",
-    "time": 1797608968000
-   },
-   {
-    "title": "이집트·파키스탄 외무장관, 베를린서 미·이란 협상 재개 논의",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JNzdQWDRFcDFIZG1YSVZvWFFhUjlQUmhUVW9lN1huX2JEb2Jhb2VtYlJvYUpXcERXckFRQVFUUDVRdk55MlJyd1JaaFBlMVBKSjlZ?oc=5",
-    "domain": "뉴스1",
-    "time": 1797608867000
    }
   ],
   "DZA": [
+   {
+    "title": "베트남 출신 선수가 맹활약하며 팀의 바이에른 뮌헨전 승리에 기여했다.",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZFdEMlAzN1dsV1lDaWl0QnhyejUzcnJlUjJ1VjI0eUdRbkZPUDZTR3l4V0xJT0ZSc3JLb29QN2p3NEMzcWtkWlJ4YzhsaUNyRHg1MHF1NEJOdk1XUHZHdUtUTDRGUmxVM1l4bEVzTXJMZDdkUDNreU5lUnlaVlJMVHIxRDJYMG40WENEd0llLXI?oc=5",
+    "domain": "Vietnam.vn",
+    "time": 1797770198000
+   },
+   {
+    "title": "알제리는 세계에서 가장 주목할 만한 관광지 2위 안에 꼽힙니다.",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYlRjbTZGZWFBQkRuX2Fhc2xNOEdkMHV2XzZVV19iLWNsT0hpNVN4cnJnMElBN3pkZU1Cb2wtSFlFaDdSbTlNLWYwQ01jTl8zdEM2cFYwVjktQW43SWVCellWYm5sRFpsWGdGOXFaTVExdnRCZjJSa2NzNUxuODVST3kyZnhIaTRhWGJpNWt3?oc=5",
+    "domain": "Vietnam.vn",
+    "time": 1797767512000
+   },
+   {
+    "title": "한국, 2027년부터 전기차 구매 보조금 정책 조정 예정.",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHQ5QVJ4UUl1RGUzS3FhZndDcnhhVksxQjFoemJhU2I3RU5EVUVISTVUZmpjb1pqVEJYSU1WVmdlZmdrcldiXy1LWmRjZ1I5YlVkNTUxc2lQMG9pZzhnLWptRVJhUHhHZVhmTGdwQ0Vrcl8xdld1V25FTXdVY3FGb29HZVBOREFNNUtJeWNYUXRhUQ?oc=5",
+    "domain": "Vietnam.vn",
+    "time": 1797746137000
+   },
    {
     "title": "차별에 분노한 프랑스 10대들…유족도 말린 ‘격렬 시위’",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15cXl6UVh1M3FHYXJWbE5IU1VfWjE4ZXAtSGxLMHlCRXY2bm1jSUl4dTNrM3hoMmptb29aZEVtRDIwQVM4UDFSSjFwRWUyLXV4OUdPaEx1amVFVU9pdUticy13elJKQ0Z5?oc=5",
@@ -531,31 +549,31 @@
     "time": 1797646380000
    },
    {
-    "title": "포체티노 떠난 미국 축구대표팀 감독에 마르티네스 유력",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UaVphTzNQZm1RdlBUbFdkY0Z3WGNTazZ6b21MNHhOLUY3UFFPU1ZyM2lhUTFIY2tTSDFtOHA2SW00TGxwQ1lfWXRKQkZUVFZPOEZselRfSGE2c03SAVZBVV95cUxPRFBtbDV2eVJIVUxIRDMwRmhxdjd5WUdmdkIwTV9kSkhUX21BaEtjdnZDU19zZFZFcFFkUU1hTlQ5alRZMnRlaEdCd1hGUElTTE0zNU9aZw?oc=5",
-    "domain": "K-VIBE",
-    "time": 1797644763000
-   },
-   {
     "title": "제6차 한-알제리 정책협의회 개최",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUmJGdEIwcDMxMHJOTWNjOHI1dHJxYklXeDhlbm0yR1RJM1llaEFtOUNqeFR6WEhZWm1Vci1pTWpmMFVxcHNwSnVtWmpVZWdxeUlzVTRDRHctX25pVmp3ZzltVXRFZ1lUc1FpZUJPdlNXTHV0NUg1ZHhxNWYzWEpUNlhTeTg?oc=5",
     "domain": "서울Pn",
     "time": 1797596890000
-   },
-   {
-    "title": "인도는 보유하고 있는 2,400대의 T-72 전차를 개조하여 몇 대의 BMPT 터미네이터를 보유하게 될까요?",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkZUUDRycnZLaGljREN2Qk9HeS1rNFdEZlQ4UWhpWmpuZ0pYRFo3VUQyOC1iX1Fpc0c4MElFZkNLS04xNlRBWWltdUZnQU04WnVTQ0ZVVlNZQzRuSWplV09GS3ZQYTZEQVc0aFRyaTlrdDhuaUxndC01WXhYU3RqLXpxZVR4WlRVMWpQTWxrZ2JmM1FPUU5NTDVKQkJNb3pRVE1B?oc=5",
-    "domain": "Vietnam.vn",
-    "time": 1797595105000
-   },
-   {
-    "title": "주알제리 대사, LG전자 위탁생산공장 '레일란' 방문…근로환경 개선·유학생 지원 논의",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtSUxCRk1fUzFKM1ByVnh0NWFiSEpyemFGMXlWemZ2aVBmdGN2QzV5bmc5N2k2T2s3SWs1d2ktUjF4YXh5WU96eEVBb0kxdFY0blVKMVBVd1FOaGhBU0FpSQ?oc=5",
-    "domain": "더구루",
-    "time": 1797577177000
    }
   ],
   "BRA": [
+   {
+    "title": "중국, 러시아·브라질과 AI 연합…미국은 한국·일본과 협력",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aT0pORXhsNGJCR3BQTjlRX3dVZzFGQ2tKWG1YXzd5Zk55SDRFZDYySzBvSlNtczNzVE9IY0Jzd1BYVmlpNjlKNWFhMVQ1Zw?oc=5",
+    "domain": "전자신문",
+    "time": 1797766063000
+   },
+   {
+    "title": "중국 주도 세계인공지능협력기구 가동…러시아·브라질·쿠바 등 29개국 참여",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dEtiZXIycEpVcFdFT1BoMy05cU8ycFBPR0E1QS1kWFAwSm8xeGllVFdlNk1qb014LS03X0YzbHRoWFBRVlpaeG8xdUlYMmN1?oc=5",
+    "domain": "문화일보",
+    "time": 1797754960000
+   },
+   {
+    "title": "[포착] “방송국 카메라 날치기범, 전국에 얼굴 생중계”…심각한 브라질 치안 상황(영상)",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKT2NFekpwRVBocFlyXy1ueVh1amxUNEp6VlVKQ05nVk9yRU9PSGR2SnF2NjRIdTdMbXktMUpROVFkcUxGM1haLXhacWNtNWpxczRnV2pxbzVzMUZYeDlTX1FfTWNoaUtZaWxoSXBWTC1ZSTFmMndKeHZZaDc?oc=5",
+    "domain": "www.twig24.com",
+    "time": 1797754437000
+   },
    {
     "title": "강바람 타고 온 산타…브라질 아마존 '산타클로스의 친구들'",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zclZsUE9rWlpKQ0s2N2RqUHYxRGxhRkY1R0dNYVBMQmExakFXTF81ZmtrU2c4a0pYOHA0eVZfMXB0ckQ4WklJbVB6Uk55X0pDN1FRTTBmamxCWkE?oc=5",
@@ -585,30 +603,30 @@
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yUTkteEhsOWxqNy0td1oyWGEwUHl6c2JfaHRoUzJFNGREbGhFYUFvYVdhSGNPNzhOOTVNUzFrc1ZoU3JxZHhDOGl3VDk5V1dUMFdDUFZNUTVnVnZlaHc?oc=5",
     "domain": "더구루",
     "time": 1797636710000
-   },
-   {
-    "title": "이란 여심 녹인 중저음, 브라질 홀린 삼바…이 남자들 본업은 대사",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qRlVXS193NEcyeWc3cHpncnlNQWVuS2xjVEJ1UjV6WXpyZ3hKQldnal9ZUzZybTlGUTVPTjJ5S2p1aWtBRTlUdVVGcHR2bUhtaWE0QzZtUnNhZHhoUnV4NW9n?oc=5",
-    "domain": "미주중앙일보",
-    "time": 1797634800000
-   },
-   {
-    "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
-    "domain": "연합뉴스",
-    "time": 1797626064000
-   },
-   {
-    "title": "브라질 최대 암호화폐 거래소, 4900만 달러 해킹 후 출금 재개",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjhlWGdmQWZTU1Z3ak5OS0pycGhITkNOREVZNjloZy1jQlNtY3FVeXM3aHltaWRUMGotaWJ2NUw4UEJBRUU3OUxsclBhcDVjZFFHNWl5cENVTGZLenN2b18wTzRON2dCRC1vOWNCdXB5U3E0YVl0NXFackV5NXlXSHdLVUJyZ2pkQkJmWGxR?oc=5",
-    "domain": "BeInCrypto",
-    "time": 1797612478000
    }
   ],
   "MEX": [
    {
+    "title": "테킬라 한 잔마다 ‘물고기 떼죽음’ 갈색 폐액 15잔…멕시코 삼킨 재앙",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2QU5qTEc0Yl9zLWE3UW9jaEQ2RlhDUWhkcHhQWTdCbDYzNnZHYk9LMmI3Ung4c2ZERndVa1RvSHh2MkpkcmZPYUNlTUNxdW5Mb3JjMFVNenFRSkhVSmIxeVFZdTdtNFZKOW5xbXk5Yw?oc=5",
+    "domain": "한겨레",
+    "time": 1797769200000
+   },
+   {
+    "title": "생방송 중 울린 총성… 멕시코 인플루언서들은 왜 카르텔 표적이 됐나",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNW5teE9KaUw5d29WY2pwLUtWTi10UkpmMVlIWUw3TlZ5Xy1TeF9MWFBtY0FHaEdsd2xKWWloTl9hOE9JMzV5Y0d0dXpsd0JNYmRHNTdnLXVwNDJmRks1ZXY0alppOW5sUmI1UVEwbzhSWmlWb1dicW9jTWltOHE5R1lNbHM4LWw4a0xCOTI1UnMzS0hzVFE1ejBUb1g?oc=5",
+    "domain": "조선일보",
+    "time": 1797751864000
+   },
+   {
+    "title": "한국 여성평화단체 IWPG, 미국·멕시코·파키스탄 여성 51명 평화교육 수료",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RUjBDb0VLZlJZYUlZTzdtY2k5cnZ6dHFjZnZ4RE9HWXRxb3ZjUXpvQ1YtemxTTFFDWTlKMDQ5aHBHUklzNG9zenVmbGwzV1ZqZHVfUnNLelZaU2JrX2Z4Yy1GWTVsSUQ2T0pkUUZB?oc=5",
+    "domain": "뉴스코리아",
+    "time": 1797743907000
+   },
+   {
     "title": "실종자 가족 곁에 선 사파티스타…멕시코 '진실·정의' 행진",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wY2lGbW9Fak5PRFJpdm9jalJnemZ0aXJNSU5uTk1KLVpxbVdnd1R6X095UmN2THdncmM3c0V4bGNOSzBoRktxNWVQWVgxSXBTMkU1QVVXQXV1Q0o2bEZuclVuOU1uaTNiR09wS0YyOTF2YnFvbUMybg?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN3JxNERONHZDSmlQVjVJaHVPT2xrNWFwc01pZG9UTUpZY3VpYzdDalMwWkRTQmtONzFkeUZTbGstU0dLeXBuLTdnVmhvaHRITGRkczVMQUhOWnc?oc=5",
     "domain": "연합뉴스",
     "time": 1797730371000
    },
@@ -635,77 +653,83 @@
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZcHJaQXBvcUNxVzUzem9xMEcwSFhIbnBDTHJpTmRhN0k0LXBiSUJzdEZKSmdxY09FVEtsSXZ4SEQ3cTNqZ0gzYUh3?oc=5",
     "domain": "SeattleN",
     "time": 1797696430000
-   },
-   {
-    "title": "멕시코 열연 308.7달러 관세…차이나 쇼크 막다 한국 공급망 덮친다",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SNjBPWGpvX1FBNXRURlBHRHIzZ0UwUFhMQTQtOXFJVFU4UHk2WXB1N1drNWx1NVY5RnNCZ3dCYkxoX3A1ZlMyMjdhazJxRmM3Qm53ZWdSRHBJOWEyOTFsTVF0amlrd3FUaHdfZg?oc=5",
-    "domain": "센머니",
-    "time": 1797694740000
-   },
-   {
-    "title": "멕시코시티↔시애틀 직항...내년 3월부터 저비용항공 뜬다",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxTUYxSGJBVmFtNk5pOWtNTHoyT3p1ZVVkLXFESTdicjI4RFRlb2ZMOXJhQnFkNkNraHJKM2I5OF9JLVRCM1JycHFFWXlBdEs2Y1ZfZ3pXcjNjb1ljN2VKcnAtU243YnRZdzZfUWp4RdIBc0FVX3lxTE9jZGFMc25pWFlpNWI5dGVJdnVTVmQ4TFNMbnd3bVZYcWwwQ1hpTnBhMk1YaDk2dUxfTHhQTU1jMHBRbWxyR0V0aXpHVllQOUpQTXk1Q21kMklFdG5WWUEwdnNXa1ByZllNM3FBYjNlS0V3Y0E?oc=5",
-    "domain": "시애틀코리안데일리",
-    "time": 1797686389000
-   },
-   {
-    "title": "아우디, 멕시코 공장 전기차 생산라인 전환…최대 10억 달러 투자 전망",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51MW5namlwZ051WlpFd2V0QWJWeFZ3alIzWm1PU3VWZGFUTWpweTVhU1QtS2NkZGFfalM5dndfNXoyWi1lWkhiX3hlUmxfbjFGQ2lTNEt6OWFRWWpYNUxna05Kd1ZMWW9a?oc=5",
-    "domain": "국제통상신문",
-    "time": 1797657299000
    }
   ],
   "USA": [
    {
-    "title": "'900억달러' 콕 집었지만…트럼프 청구서에서 빠진 5가지",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5",
+    "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWGFGT2FMcEQ4VFVJYXVWVTUxY1BLdEllNWJfR0VGWEVodGV2bmtXOU9KOGZWalNzYmNVU0xMdTZ5TzVFNHZkTnd1T19HV0IxNXBmdnhTa1E3QQ?oc=5",
     "domain": "한국경제",
-    "time": 1797731619000
+    "time": 1797758399000
    },
    {
-    "title": "미국, ‘엔비디아 칩’ 중국 우회수출 차단…대만 기업 10곳 수출통제 명단 올려",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfd0tBbExyaHB3WWNFcElKWTVmdGJDSVNIbW51alNsRm1kY0oxalFKME5fSExxUnR4bW5VLTFmY3JLbnFlSV9ZcXhkR2x5cHRSMDVycUtiNDhLZVM2N1NKZnpVR0taTUp1aWNwUndn?oc=5",
-    "domain": "아시아투데이",
-    "time": 1797730153000
+    "title": "용산전자상가까지 뒤진 미국…트럼프는 “대만 반도체는 중국산” 발언으로 논란",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlWUVCbUJqOFVRelZKY3FGVHRqdTJXUDgxSTlOSVh2ZWQyTnRBc0dhYnFDYTJaTXJJc0N1U01pQzROTV9Kd2xkcTlFVWdiZ0xuWFHSAVNBVV95cUxNZWFGczJQYk8xQjBwa2tpNVA3Qi16VGRVYjZ2RFJPTlBMYW1ZNW9Ndl9yaWdsaUFPQjZpZDgyaWN1MjlDNFFrS1dxQVhZY2hHMTkyRQ?oc=5",
+    "domain": "서울경제",
+    "time": 1797755429000
    },
    {
-    "title": "미국, 이란 석유·석유화학 해상운송망 추가 제재…선박관리업체·해운대리점 겨냥",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HQjl6cDVERFpXN3Y5elUxTWhrc0RRMmV2RlpYRl9iWlhTQUVLWE9tRnJUdElBcHRodjFYbFlpR0VrVXRvQ0gyRlR0R1pGNFgtaENtTGlWTnRKNnRhSEZaNVgzLVdyVVhsN2ln?oc=5",
-    "domain": "해사신문",
-    "time": 1797724800000
+    "title": "트럼프, 대만산 반도체를 ‘중국산’으로 혼동…대만 정부 반발",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44dVNjd0tnS3BONjZndGtRczdDZ0dYZE5TWmg2WVF4dlc4NFRONElPelJFYnpRSldUeTRjTzl0bnlLVk5kNU5GWVJ4OEM4THpISkNVeUR3?oc=5",
+    "domain": "헤럴드경제",
+    "time": 1797753004000
    },
    {
-    "title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsMDdkWmcwRF9sNW1LNFpicVkxemhvMU95Vk1OMXR0ZzNVdU90OGJWNmh5NTVNTUVWbDFFNkw4X0ZhbnFsWHRBV1dyWDJQZC1TQjYzWFpMQUhBYVpnVEMxeXVzYWZOLUtIemc?oc=5",
-    "domain": "SBS 뉴스",
-    "time": 1797719249000
+    "title": "트럼프 대만산 반도체를 중국산으로 언급…대만 정부 이례적 반발",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FVjdpTzgzRFlueFZWejdJVlNrMTZIcHlVdTZrUGkyWUdhVmVEZ3N3Zk1HLTZ5N21SWGJ2ejRvcWR3SWg5U1ROT29oSlBqNUtiSVItWlgzVWN6SGVXYUpFSU80UExjMUhsbXNJaXB3cw?oc=5",
+    "domain": "전남일보|진일보",
+    "time": 1797752563000
    },
    {
-    "title": "금으로 버티는 이란 경제… 美 제재에도 65톤 수입",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXZ6WVlWbDRTcWI5Vm9ha1ppMVNvNmwzR2txX0FWZUYyREFPaFZKWDZGSXRqRUtlT2dUdVJQbFdkZ19jT1p3UlE2QkpNbWY5ZThhQ21EY1BHZTFIdmxPMXlaTFc3clM5Q1lRVU0weTZidUh1MHlkcXRlek9UUGw0NkZ6YndseUpmbHFTOWFRSkFYeEs3bG16QnNQOTNjUdIBsgFBVV95cUxNSWRVYWphOWt1LWtmRTJBRUtXNThsNk8wQ3paSGJLTFpXTHJqbXdmaG52M0NiMjFTMFNSbklwLWZ1RjlFUG90OF9ta1ZPdUEtQncxSTFXcUFnSW1LSDJ4aW5ub2N3aWFYa2szNWNzbXBfU3R5MEJPUUpfSW1RMGl1TjJzMHA2VHJCcGh5bXZyMkN6ZENUQWl5a1JrTzVzNGpsUkJOT3BtRmZtWXNvTV9WdjVB?oc=5",
-    "domain": "Chosunbiz",
-    "time": 1797714406000
+    "title": "예방 차원에서 전산 시스템 일부 중단... 미국 국무부, 보안 사고 가능성 조사",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91dU0wMXN1UkFSRUZoVTZwbnBfUmVVZF9pa1ZhUDBXbVpWNWd1QzJ1RnJOM0pLczM0Zk1fYm1oeVdvbGplSi1pTWUtQ2Y0Nkpha0piNkVEdlRVWlZHMTJxcGxKaGIwZlhtR1dj?oc=5",
+    "domain": "보안뉴스",
+    "time": 1797751680000
    },
    {
-    "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
-    "domain": "비즈니스포스트",
-    "time": 1797714000000
-   },
-   {
-    "title": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5",
-    "domain": "이데일리",
-    "time": 1797711469000
-   },
-   {
-    "title": "미국, 한서 멕시코 공장 노동 사안 검토 요청…판정은 아직",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR01Qa2R0YXJGdUtQSVY4NHRDMTFoeXdtY3U1RGFIb0VhSXBaRDVoMHZnSEdYNUZWR0ZTUk9JMmZfZTRzUDNNbTNNVmFYQi14LTJzWHZJaEpqb2k0NHA4MjBtMk9aM1gwMmtzWXlYNG5PQXNyWU9TMU5Gai1BcFVqM2xR?oc=5",
+    "title": "대만산 반도체를 중국산으로 부른 트럼프…대만 정부 공개 반발",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0o3QlU1RUJzZXR3cTNWVlNlQUtuS0NEZ0F5WldzQjJlNGpjY0FQT25Qam9hR3BPQUVSX25sUHhLOUJIZ0JFS0pPa3JjWUlaMEY1dFhtdEpQQ0xDbWJsNldQRUFKODRiYVJZLUhLQ1VYTXYzS2x4WFBDSEM1RlZKUmlB?oc=5",
     "domain": "글로벌이코노믹",
-    "time": 1797709500000
+    "time": 1797751127000
+   },
+   {
+    "title": "트럼프 “대만·중국서 반도체 생산”…대만 정부 반발",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sdm9rSGwycHhEZGp5ZFVjSUM0aDUwTTZQYVdST0VILVRCNjdDcGd6S2QxSDlmTDFlOXdDT3J2UGpwVno5UGRwdk9uSQ?oc=5",
+    "domain": "재경일보",
+    "time": 1797751020000
+   },
+   {
+    "title": "대만, 트럼프 '반도체 생산지 대만·중국 혼용' 발언에 반발",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83NWVydDlPeEhzSDRRZkU1c3JidHUzSDlIYzZQcXdhZzNKTUZtVk9OdXE2NGVkY0F2cmdlNGZkYVAyakN3bnFwTDl1dVVfMWhIR2ZuRUc5ODM1dEx4ejlXTdIBYEFVX3lxTE83NWVydDlPeEhzSDRRZkU1c3JidHUzSDlIYzZQcXdhZzNKTUZtVk9OdXE2NGVkY0F2cmdlNGZkYVAyakN3bnFwTDl1dVVfMWhIR2ZuRUc5ODM1dEx4ejlXTQ?oc=5",
+    "domain": "연합뉴스",
+    "time": 1797750368000
    }
   ],
   "DEU": [
+   {
+    "title": "독일 콕스타 스타크 다지기, 1개",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1TUG44UENfeE9HSkpHUmcxMjZaVnVtMlhEYnMyalBVQjVKREdXLVJwSVVNcVRjWFhka1A5NTlxVm8?oc=5",
+    "domain": "toss.im",
+    "time": 1797759695000
+   },
+   {
+    "title": "“중국차라도 만들어야”… 남일 아닌 ‘독일의 눈물’",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVFZrb1ZXcU1WOXlDTEtmUEdYVHU3YkhrYTJ4OGg5c1JIRUdDb3VXYjFiX3kwc2dnWHNwWjJqaldKOENsd1hVN0VGWE1hbTZMZjNuYkQ1VFAzOTR1WlgzU1J0d0RldGFNeFdOcU1RUzRaZlZh?oc=5",
+    "domain": "서울신문",
+    "time": 1797759271000
+   },
+   {
+    "title": "독일서 선로 추락 시민 구한 부산 청년…전재수 \"제2의 이수현, 자랑스럽다\"",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RWmhaWnV0M0w1OWFXZWhuanZDT1R1c05DT2pnYTJ6RmZtQnM2bDI5NnR6RDFQWjVhZXlkS3RVOHoweFdqZ0swVlRmU3A5dHNXeTR2QV9zTzR6ZW8wNG1vYnFMZmdMQkFVZURDZVlLU3RBNXJi?oc=5",
+    "domain": "부산일보",
+    "time": 1797748926000
+   },
+   {
+    "title": "[원로와의 대화] 베를린에서 독일 통일을 지켜본 박성조 교수의 통일론(統一論)",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOREZfcjNWRUhMMkJObDI4Z0dZek5zb2JCeTR2ekI4UzBoWGFxalNBcnI5TUVIVnZvaFR5Z1B0VVBlVVplaGpfM2Z5cTB4WXVmY295dnBwaDQ2azBGUjRZaFpIRGg4TjZwcGVaMQ?oc=5",
+    "domain": "월간조선",
+    "time": 1797747779000
+   },
    {
     "title": "탈원전 독일, 자국 원전은 닫고 해외엔 핵연료 수출",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzT2hlODZuYl9laXNDQlE4T0xESlh5QmZjNWZyVmJwRi1IMkJHd3c1NWhLSU44QTlhb29EUUg5YVJITWQtampzUmxGYXdkYWpfakdLc3NpM3MzTmVmWW92Mzg5d28?oc=5",
@@ -729,33 +753,33 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IemwzWUxWakQwYlZNWThoY3lYQ0pQbnhHYk9xS016OHB4dkNrUXJKSUFhWWxibWJILVRjV1IwQnQzaFl6TW1HMnNNZHlWVC1UaEVOTTNWZ2h5ODJZMjBiOUhvdUc?oc=5",
     "domain": "매일일보",
     "time": 1797735600000
-   },
-   {
-    "title": "중국차 시승한 독일 유튜버, 감탄하다 눈물…“사람들 일자리 잃겠네”",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMDFaa0NwaWlCZng2MG5IVmd2OEhvek5Qcll2SzQyZEthSVdqY3VFTGw2OUVxVmxrdHpnMlFULXpRTVRnVmxIVHBqMVV1cXJQNmx2eThPUTdZdTZ4VEhXTWhBTFh5OXdjeXBIcThtRllQX1lnR0pMb1gzWmhnM01sNzRn?oc=5",
-    "domain": "한겨레",
-    "time": 1797724680000
-   },
-   {
-    "title": "독일 \"60세 이상도 예비군 의무화\"... 병역 거부 90배 폭증",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMml2aExvV0lKMjJzNVdoOXlnTnBFVTZPb2ZlZnJpRDYtYzBheDY4MkpPSnZWZGkzSHFRY2JuZ2tHV2JlczMzMi1hOGdTT056bUFjdHY0VDdxTEVnR1hQeEtoYmJGOERkMlN4ajlmNzhaYXRrWWs2RkNRWms2bmEwZmljbERkR0dsVGRxSXdPUHRXZVRMcEF2T1ZzZmZpZw?oc=5",
-    "domain": "조선일보",
-    "time": 1797716940000
-   },
-   {
-    "title": "시애틀 캐피털힐 명물 독일식 맥주홀 ‘라인하우스’ 문 닫는다 > 시애틀 뉴스/핫이슈",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sZk10U01LTV9tMlJZTEY4SEUyeF8td2E0NzJUZE1ULXM5QzF6MG5lUTBjU3ZZVTVueUZFUWlTZW1aU3ZRNWYzT0l3?oc=5",
-    "domain": "SeattleN",
-    "time": 1797697940000
-   },
-   {
-    "title": "독일 베를린 성탄마켓 테러 모의 IS 추종자 체포",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zMnVibUM0dURfckZsaGxINE0zRXN4SmtuRnlMSEE2NHdITlVlNXJPVkF1VjNjV2NMVy12ZEJtTWxvejBXMG5EWUN6M2tGQzlfSTk3MkVHdHktUTN4c2tyQl9peEVDc00?oc=5",
-    "domain": "연합뉴스TV",
-    "time": 1797691440000
    }
   ],
   "UZB": [
+   {
+    "title": "우즈베키스탄 아스키야, 주제 하나로 재치 겨루는 구술예술",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MNFloVExLSEliWG5rNjVUQXBnRjROV0Y5cDd5dG1CVC1mbzV5Uk1DdFJqMmxueGwxSVBSME0yM3QzMml6U2FTWnVWMlFFcW5VcEZEM1ZaTjk2WkNndlZLYUpwSTVGQQ?oc=5",
+    "domain": "비건뉴스",
+    "time": 1797767139000
+   },
+   {
+    "title": "우즈베키스탄 사마르칸트시 경제협력 간담회.",
+    "url": "https://news.google.com/rss/articles/CBMi5AVBVV95cUxNSHhiRDNxRkNNdTZaTk9MS05PMlJmVjFSbFdFRE1iM0xzaHo0bTB5ZzBvMnRKZmQzUGRVRktnNEZ4RE5rNDZfMFdHaTlQVHNQS1pZWEROazB0M1dPZGZZNEVJUEx6bEJRT0YwMDNjc1dWc0dJSm53azdYY0xVV2hvODZtdW5MU21sTTdiY3NubHh6XzVtMmMtQ1U2Z19LYW5ueFBPTHVyNzF0YlpLZTdxaGpVNTJtb3J6cWlFVWlXZTNfSnlQenlTdU5JWVh6R244cUsxMmVncm9RaUJiVEVGNVhXVEZNSHBzRjVUU0tYeHhoY3VYTGNWeURpcEVQdWdzdWp4R0lQc1I1YzZ0Q1lqZlVYUnRpQVJlX28tYjNwMGdnOWZRazJYcjF4aC1sUmgybjdyM1AtTnctTTFlckx6NEJKSzBwcU5SWE1adFRYdmFOY0xwdXJ1cHhQQ0llemVGTmtqNU52djBudzZfZFFkT2VOQ04waG9jcWRET1NPQlpkd1RuUDRNa2FhZkFfcDN6SENxankwd3VqQThVN055allzS3kzU19iVUlTOERXUEhHSkYwa0lIcHY3VG9lQ2ZLVlRfS1NiQXI1WTIxZlFiU044S0E0WmhxdWJmNnlkMFotckVpN3d3VTFGNXJWVUNxNzRtRnNES0ozQjNHRFBwWXZaSTRoT2R4dEtuYmxEOVMwdU5FMlFlcmhzNFRwcU5jdjd1ZkdQa05UOWpaVXlFdVNPNWJUX2tobjl0RTZrcXlIV2h4ODdzdFhMLTB3VENYYjRBSXRsU0VtejZkbmJvZEVHclZOZUpJUWdHTHVGbWQ4bXZwU3dLeUFFb3NqOXlDU2ZhejE0d0xOR0daSDkwSGptRjJ2ZEdlYmtMTlMyMVRRUnhLTDF4QVpsRE4weXZnejExM1RRU2tuNTlCNUNrS2E0c1phREwyT2dvOXlqQUNyazJOc21MZkoxaEVaV0RDYnFyag?oc=5",
+    "domain": "전자신문",
+    "time": 1797763092000
+   },
+   {
+    "title": "맘스터치 우즈베키스탄 현지 1호점 전경. 〈자료 맘스터치〉",
+    "url": "https://news.google.com/rss/articles/CBMisgZBVV95cUxPaVpUd1JzbU9RWTI4QjRRTExFdjhYaWRhaWk2dDgyZ3N1UEVyME1fUExwbXlPWnIwbkdfU1J3VnpEVGU3UGxkVDg1djRsM1daSWlnbFNLekFYLV96ZlhSSDl2U1dGUE94T0Vvd0w2M2x2OGNBRVo2Sld4ajNXZjkydzVJWGZqc1N5N1gzWnJRamN3U2JIVGFPaUtDdjhIWVRSTUJUZFhocDZpR1l0R0tBNElDcnhCRHNGcFBjbGU4RTlhYXF0a2c2djFyZjlGcV83NE9HZnRXRFVUR1JfenlfX3pVTng3WTJ4eG5XWWtXVWNZdkNIN1ctYTB0SzN6SmI2SHpwV1NKQzBuclBYeU9oSlpaR0FJd2pQeGJUZG9UM3J2VUtSNDAxc3c2RkpsYy0xWE9sdk94VWhpdmxLTmJWU1pkTU5NUmt4STFXRmJCSmo1TWtCWE1DS21KMkRXdDZVVzhXV1pEdkZnMVNmVEVBRnozanFZRUk4dm54Mm4xaEtzYmY0YlNaTlpldEY5UEJIcmhiaVFuQ21OMjNVbTJ0V0ZEVnIwZzEtUlRUNms1Rmw1OURWVkx0QktidGMzS1lkWFJvczFMUFBnQm5mQnlwdzlleTZtb0dwU0t6ekV0YjRyeW9PejdMR2VkNDZaeHlqbXBwdjRZT3B2YTFMV2tfYlV1VWFWNUcwRk8xeThqcjJmaDZoUFVrNU5WTHlIanZNTTFvekxMS0YtcG9PYVNVTF8xakdSUkdPNTUzX3padlRoTW4wMUZRNDFYMVQxTjNzYU1MRVQ2cTJPMjJHeC1SWGZrQ3Z2QThqWnR2OEFtRjBQeTk4UUlFaWNjZUZDeHVoeGc5NjVzVms0UzZzeVpXTUZfVDlOblBEemRxb2xJTVNQNGxINTBWcFpCbzVsS3MteUE0U25HTkxDZFNUWnFiaWJoVml4V1BWWUpiRDBVMlpkeEhUWEMwZV90OG1qMVVOSkVEbVYzT3FWaGE0ajVvcDFTWGhBOURxVG1jUmhHU1ZYTDc0Um96YUFMM1lxMW9uZXdjandSd2RCQzl4TmNYNjFWa19tMDMwam05NmtEVmlUdw?oc=5",
+    "domain": "전자신문",
+    "time": 1797753336000
+   },
+   {
+    "title": "우즈오토, GM 장비·부품 연 10억달러 구매 계획",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5URkZxVGE3cldXS0N6aEdRUVR6VXJ2am9NLV9mUjBXd2xIdEpkYU5nN3FyVlg1emthQlpLR1Uwcl9nXzhkajNiaXpnSXBJbG9YNVB2U0Z3TmI1cDR0OVB3Yl9oNUdJU24xb2wzRg?oc=5",
+    "domain": "모터매거진",
+    "time": 1797735661000
+   },
    {
     "title": "대전창조경제혁신센터가 우즈베키스탄 타슈켄트에서 지역 스타트업 해외시장 진출을 지원하기 위한 'Korea Startup IR Day'와 'KOR-UZ Ignite'를 개최했다.",
     "url": "https://news.google.com/rss/articles/CBMizwlBVV95cUxOR2ZTVmxSWUJZN2UyQW1LZUpfNjZjVXBoMlVhWUt4WEdBY19vTUVvck8tR2V1RnVaVEwwdHdrWDNNdGR0RDBUT1ZZRnBvV3N1bWxBMms2V0pJSkVYZDFNcW8zS01UeHUtOXhRdEE3OVB4UVhBclZnM3o0Qk1DRU1Nb1E0T2tsYjVzS1hyVjBzTldaeUthM2Fjb3lGNGVkeDZRaUd1V05paEtNTGtKRkxWMWVGTGNKb0Nla0htYlBOR2JyRHNOSFdwcWNNZWdQQ2dwSEEwWVhVVWVTLVlQemdXSDB0QlZOX0JRVjYwVXR4TW55aklYRC1xbjk4Wm1YdVhHTm51RmVvUUFQVmRtdUd1VGRSYllVU3pvUGhsOEppWDVyalRUNmZLd0hTMG9ZaFU5bmc4dVE4WW5CSTcweHFzcWRyd3RtVU5jSW9IX3k4dlBSUk1kbjVEY1VhelNKUTVEekRRUndmck50NFNCeFRBZk1mdHNNS0daRURqZ0Z2dW1ONkI3Q25qVlpRWmFLU1hFdXhIRGxjNUQ4ZTdURmhIaXo3OEFVb1RJU2JQYzVURXZJX3V6RFZ3XzFoTDd6WFE3eDZvZ0VDajhVR2xRLWJkX1pJS0ZQSENKZFp3aTJ3dWk2dkhyanAtV052R2lhX1VhZmw5STU0S01Ga0F2QWQwNVdodWFySFFUUWR4T2gwOHUyXy1KRUdWM3pYcDZKLUhHeDBEX3UzVXNORGJ1UmEwdUstUm9HaHZKY1ItRW5zcTBfamxkVzFGNE5aWUo2a3VJMXFETXhKT094R1VPRV9nTmdyQkZuRzl0STZjWkI2MTdMdk40T0ZnaHBNSHhfcjJ2MWRPRS1POUZBT2x6UDY4dnl5bEE0enF2YThFV2kzVzF1Z0lmempHQXNFUmxSQTI1U0NCUFJmNG9BVHF0cW1UQzFxTXJHNVUyeVI5NHNhcXRlY0QwQ19vdmdaLTBTeGRJb1pkRXF0VmEycUZxUUpac0U3S1l2MG11UWt0Tm1ZVHhFOEs4ZWdld2RIOV9FVGItWjFVWU1Ocnp6dlNvZGZ0TjI3VEtocHhIbFVfSUc1UVhZOG80ZWs1MjVYYTRDQ3I4dkxKNE9feFRFZXQ5TXVWV0xBbWxmUmQ1ZXV5NUEyOVA1M1NialdTdGJLbjRoTlpuZnZFWGhYZTNPNmNCTUVsZ0llYVRyX2g3VC1CRTUtbFctWVMxVFVUVUlPSGZKWndFT3hKLWV4eWhrM0RMYlc1eE9uX0NaWFpBS2RGWHBLa01yRWM4SW1BR1Z2dThfQXZDNU80cjRTbXpBSS0xT3BRTkF1bFprV3lpVDBpa1EtRmZ4MVpnc1BfeU45eFJzS0w2NjlKaS11ZXFvci1RWkV1d2dpZHlnM1c1aWFmaVdTYWJrV0lFSWR2aXBZSGZqU3Q2S3djMU1rWHhfcjdheGRSaWpfVE9qOVFUZ0trSDBLMG9mU3pZMTVoZW96TS1XMzdzVmJ1UnJEUGZpaDhHU01vMnZwa2VCWER4eTBXSV8wNExtbFhLeFl3ZVZUR3FUMVAzRDhsNVpaM1hnTGFwa3BUMEFFRlZHNUxWbUhMQlJVbjBHSjhEczZhSE9SSTN2UHlIeXVwX0xwU3NtcWZmLVNJ?oc=5",
@@ -764,9 +788,9 @@
    },
    {
     "title": "우즈베키스탄 항공, 보잉 737 MAX 25대·777-8F 화물기 5대 대규모 계약",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CYWRXZXlGMVF1RHdERWNDTWhONWU2X0xCSmpkR1ZpU3JPNlAyYU01Q05RVHA2V2FQekdNbzFrZVpwcUs2dmxxdXRn?oc=5",
-    "domain": "뉴스N연합",
-    "time": 1797715595000
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44TExMNE1UbFNmZ2YyV3UtdHN1bUJndFdPbmZ2UXZrTGtwS0VtUUNxcFFpTllqZllIallxOEtMc00yTHAta0s5MS13?oc=5",
+    "domain": "얼리어답터뉴스",
+    "time": 1797715461000
    },
    {
     "title": "제주산 농산물, 우즈베키스탄 수출 확대 '물꼬'",
@@ -779,105 +803,81 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DQVhjaEg5MkIzUkh6cDNYMUVNYzZMU1NmTDdSQ1ktZXNXWENKTVhVVWRrYTlOQ3ptOS1FaldlajMzbUhPN19USzdHTUlTMEJ5aUU4X0hUdmRmNmEwX0FGYUdvdjZZMEE?oc=5",
     "domain": "제민일보",
     "time": 1797713894000
-   },
-   {
-    "title": "Fergana 공기질 지수 (AQI) 및 우즈베키스탄 공해 | IQAir 대한민국",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Qd2xHaGdUYUxqSGgzWHdfUEc0bXdoQ3lmT09BOFhnSVh0bm8zaGhHTGxLa3Z1anlwUjgtYWJDSmNBUXI3RlY3VVAxYVRKMkNsNVFUV1Q2VmJWME1VQ0lncmZSV2Jzdw?oc=5",
-    "domain": "IQAir",
-    "time": 1797678495000
-   },
-   {
-    "title": "하인성 경북테크노파크 원장(가운데)과 압둘라하드 쿠치카로프 전 우즈베키스탄 IT Park CEO가 MOU를 체결한뒤 기념촬영하고 있다.",
-    "url": "https://news.google.com/rss/articles/CBMiqwlBVV95cUxQN19qNVAwbXZid3VhNTY3NW16NmJkZlRsMDdib2Q0VHhWalNjUEx2TXd2SDBscGhPZVFqdld2dnVGUEFLdTNNXzBFUF9jbTBncnQ3NjRVQ2oxOW5qc0ZxaUwyNElSVUJHcFFSM0hlam1pNGdCUkJSQUFXZ1NRYnVOQ0U0b3BQRVQzdVpZNENvR2dfSXVGdTgzSjNEVU9WRTNHWnNMM1d0QU1yYTl6WFJMbm5FS0VVR3RyUWtDM0QwWUdYVkh6X3N4Z21pYzQzSGdXbFhYTnhCRTZIMEhFR1NaQlAyVS1KejFBQzNmTjFEQmRzYWdoMDJ2QUtfRmZ2YlZUNkxPcW9Kb3BMTkVtUHJVSlVOVVkwZGQtVHB6aTdJQzNvSTFKcklURDN5ZmJlZEhnT1pqM2F1M1dOUDJyX0wwZTJ6TXdwc1ppM19WVHFIVklPbVMwUDZVNF9EMmtWc3BvVFYxX2o5SjBmcnJHTXZmNV9Kc1lZTWd6TkxIWDh0a1ZFcVktdjhCRlhBS1RISVgtTWN5VW14aGVNZ1dKX1ZOczlCVTFuZnZXUUdIcGhzaldpSGNOeDRGa1dsN2tISzRCWm81cEZIRjNtS2dTSEZMeHRMcFg0dU53dG9UcWx6NHBxZkZrcWR2dVp2MVcyTlBfQVVhbXJBdTA0LXBabFZCcTh6UEZyY24xNWNUZVpGZ3pRaVRLV1hrNTdMUm1Jc1k4MVVFMEZ4Q0pXeGtCM3BCYWpzMlZoaUV3bi1zT3YxXzNDMmxrVmR0NGVYdEFEREl1cjNSZ1Y1VWtUZ0dPYWVidkI5UGJoNl9ROG9KQV9NeExHMzhCR2dXeDRXWTFSazJfSjlzZlBLVGZCb0dsZEtuaXZXazY1dm5kUHoycUdWc1ZoSEFEQl9XdklJR3J0LWZQbFRyc24zcjJPQmFoaENSaDJ4al9DTFJ0V2J4TkpOWWpNNEZudkp1Snpja1AxZUhXc0lEVUJLVlZ6NkhNZUFqZGx0WmowV1MxSldGRC16RkhtX21iampLbXF3QmQ2RU0tRGVJR0RReVN1RkdYcEF3NU9JUkxfaDdSTkNfMmo4MG1EWGdxWFhVYml6aWZkLVNTS2tfcEMxR1hUM2E3Y181RTV2YkFzWDcxRlZLOGhfVHo5X0dvZ0ZiX2poYTZzVXFqM0IwZFRSRERUUFdPTjNJb0pnbWcxVUNOYlppTFlBdW5CNzNhSW5uZGtoYzVEZlNLN2lSdmxBQlRXRzBOY0hrWjdPXzdIcnJuVEZxbDNFQ1VYay1zSWxVN0lGX3Jvb1RBUHlaZEpDYXEteDNMZ0hRTnBXRWlMSHdZV0V1WnBWLWNRZlB5X3lmZkkwQUZOWmhZTDFMamM2ZnVOMURIdVRtcDduWDNXLURfRnpteDVSVmY5QUlnUm1QaEhEQncxTDdsLTBnN0lRMGsweUFISWc4VEE5eHUzSU9qV0R0TUs1bnFaUWwwUEpJUGIzdXp3UVUwaUx6ZkNzWGcwYTlsSGJrR1dXQ3ZXNlRLc2tUTjN4VGd4dDVqLWp2NWxfNEc2N2pXQmpWVFNHV001MndxUnJfNTZvZnExZWZjYTVn?oc=5",
-    "domain": "전자신문",
-    "time": 1797646569000
-   },
-   {
-    "title": "우즈벡→한국·일본→일본→일본→일본→일본→일본…아시아 몸값 TOP12 日 8명, 코리안리거 '딱 2명'",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ubXpSX1A1Z0dPNlFRczdLUWhtbDJqSkRkdmRkYXRqYWZJQ1MzYXI0cFdsRllzeXloTDRMNU5yVWItUTh4eDlVdkJaZ1pLNlprNTlWTQ?oc=5",
-    "domain": "www.xportsnews.com",
-    "time": 1797583954000
-   },
-   {
-    "title": "[보도자료] 권기섭 위원장, 주한 우즈벡 대사와 사회적 대화 발전 방안 논의",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iYmFRYjZEcExuQlMwSklYNTZ0TEtFOFQ3UlJpalpFaHZrT3lvVTV5MUlBbFNkZk9Ud3c3WE5tYzFFcE94TFIzeHE2Z1NZNk9rSlE0T0JKbWJ6MXROVkVPaDAwZDQ0b3NtM0dtN2hMdXFDOUVsa3p2aTM4bw?oc=5",
-    "domain": "서울Pn",
-    "time": 1797573584000
    }
   ]
  },
  "world": [
   {
-   "title": "[쇼츠] 미군, 마약선 또 폭파…\"생존자 3명 본국 이송\"",
-   "url": "https://www.yna.co.kr/view/AKR20261220035400704",
+   "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\"",
+   "url": "https://www.yna.co.kr/view/AKR20261220055100083",
    "domain": "연합뉴스",
-   "time": 1797746747000
+   "time": 1797768676000
   },
   {
-   "title": "세계의 날씨(12월20일)",
-   "url": "https://www.yna.co.kr/view/AKR20261220034100009",
+   "title": "佛 시위 중 기물파손 '연대 배상' 법안, 2월 하원 심의",
+   "url": "https://www.yna.co.kr/view/AKR20261220054500081",
    "domain": "연합뉴스",
-   "time": 1797746448000
+   "time": 1797768381000
   },
   {
-   "title": "'인터넷 통제' 중국, 대학 내 '공식서버'로 해외 학술검색 허용",
-   "url": "https://www.yna.co.kr/view/AKR20261220033300083",
+   "title": "2040년엔 EU 사실상 해체?…유럽의회, 가능성 중 하나로 제시",
+   "url": "https://www.yna.co.kr/view/AKR20261220054400098",
    "domain": "연합뉴스",
-   "time": 1797746198000
+   "time": 1797767290000
   },
   {
-   "title": "자금 조달 해외로 눈 돌린 日기업…올해 외화채 발행 역대 최대",
-   "url": "https://www.yna.co.kr/view/AKR20261220032800073",
+   "title": "잇단 성비위 파문에…美상원, 의원·보좌진 간 성관계 금지",
+   "url": "https://www.yna.co.kr/view/AKR20261220051200009",
    "domain": "연합뉴스",
-   "time": 1797745057000
+   "time": 1797764364000
   },
   {
-   "title": "中, '병든 돼지 유통' 하얼빈시 고위 관계자 소환…문책 지시",
-   "url": "https://www.yna.co.kr/view/AKR20261220032600083",
+   "title": "中, 2억원대 고급 전기차 '브레이크 결함' 확인…2만5천대 리콜",
+   "url": "https://www.yna.co.kr/view/AKR20261220048000083",
    "domain": "연합뉴스",
-   "time": 1797744452000
+   "time": 1797762547000
   },
   {
-   "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
-   "url": "https://www.yna.co.kr/view/AKR20261220031200083",
+   "title": "이스라엘서 수천명 반정부 시위…새 총리 \"책임감있게 행동하라\"",
+   "url": "https://www.yna.co.kr/view/AKR20261220049700099",
    "domain": "연합뉴스",
-   "time": 1797743036000
+   "time": 1797762403000
   },
   {
-   "title": "[게시판] 대만 현대시인협회, '동아시아 문학 국제학술심포지엄'",
-   "url": "https://www.yna.co.kr/view/AKR20261220030100009",
+   "title": "브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허",
+   "url": "https://www.yna.co.kr/view/AKR20261220048100098",
    "domain": "연합뉴스",
-   "time": 1797741089000
+   "time": 1797759752000
   },
   {
-   "title": "요르단 \"10월 정교회 성당 공격 3명 등 테러범 9명 사형 집행\"(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261220027251009",
+   "title": "멜라니아 여사도 받은 美 '아인슈타인 비자' 승인율 급감",
+   "url": "https://www.yna.co.kr/view/AKR20261220046500009",
    "domain": "연합뉴스",
-   "time": 1797740543000
+   "time": 1797759451000
   },
   {
-   "title": "中, 한국인 추정 외국인 '불법 선교'로 잇따라 처벌·추방",
-   "url": "https://www.yna.co.kr/view/AKR20261220028700083",
+   "title": "日, '5년간 방위비 계약 70조엔' 부각…美 압박 의식(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261220024251073",
    "domain": "연합뉴스",
-   "time": 1797739326000
+   "time": 1797755254000
   },
   {
-   "title": "요르단 \"10월 정교회 성당 공격 테러범들 사형 집행\"",
-   "url": "https://www.yna.co.kr/view/AKR20261220027200009",
+   "title": "\"美, 고위직 노린 '이란 더티밤 위협' 정보에 긴장…경호 강화\"",
+   "url": "https://www.yna.co.kr/view/AKR20261220042400009",
    "domain": "연합뉴스",
-   "time": 1797736997000
+   "time": 1797754226000
   },
   {
-   "title": "[영상] 미군, 마약의심 선박 타격…\"생존자 3명, 관련 증언할 듯\"",
-   "url": "https://www.yna.co.kr/view/AKR20261220026700704",
+   "title": "\"건설일인줄 알았는데\"…취업사기에 러시아군 입대한 동남아인들",
+   "url": "https://www.yna.co.kr/view/AKR20261220040000104",
    "domain": "연합뉴스",
-   "time": 1797736494000
+   "time": 1797752564000
   },
   {
-   "title": "코이카, 라오스 불발탄제거 땅 96% 농경지로…축구장 830개 규모",
-   "url": "https://www.yna.co.kr/view/AKR20261220024100371",
+   "title": "英 케임브리지대 총장 '학생과 부적절 관계' 의혹…직무 중단",
+   "url": "https://www.yna.co.kr/view/AKR20261220038800009",
    "domain": "연합뉴스",
-   "time": 1797736098000
+   "time": 1797750980000
   }
  ],
  "errors": []
